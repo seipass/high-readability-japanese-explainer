@@ -1,0 +1,15 @@
+interface:
+  display_name: high readability japanese explainer
+  short_description: Draft or rewrite Japanese explanatory prose so complex topics
+    feel unusually easy to follow. Use for technical explainers, educational articles,
+    product/strategy explanations, research summaries, and long-form posts where comprehension
+    and reading momentum matter more than decorative prose.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
